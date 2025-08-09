@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elena's Style</title>
+    <link rel="icon" href="/crochet-icon.jpg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header id="inicio" class="banner-animado">
+        <div class="banner-contenido">
+            <h1>Elena's Style</h1>
+            <p>¡Todo tipo de diseños en Crochet!</p>
+        </div>
+    </header>
+
+    <section class="catalogo">
+        <h2>Catálogo</h2>
+        <div class="filtros">
+            <button class="filtro-btn active" data-categoria="todos">Todos</button>
+            <button class="filtro-btn" data-categoria="calzado">Calzado</button>
+            <button class="filtro-btn" data-categoria="vestimenta">Vestimenta</button>
+            <button class="filtro-btn" data-categoria="accesorios">Accesorios</button>
+            <button class="filtro-btn" data-categoria="contacto">contacto</button>
+        </div>
+
+        <div class="productos-container" id="productos">
+            <!-- Los productos se cargarán aquí con JavaScript -->
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    <header id="contacto">
+        <h1>Contáctanos</h1>
+        <p>Si tienes alguna pregunta o deseas realizar un pedido, no dudes en contáctarnos.</p>
+        <form id="contact-form" class="form-animado">
+            <label for="name">Nombre:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Mensaje:</label>
+            <textarea id="message" name="message" required></textarea>
+
+            <button type="submit" class="btn-animado">Enviar</button>
+        </form>
+    </header>
+   
+    <script>
+document.getElementById('contact-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const nombre = document.getElementById('name').value;
+    const email = document.getElementById('email').value;
+    const mensaje = document.getElementById('message').value;
+    const numero = '573014670278'; // Reemplaza con tu número, ejemplo: 5491123456789
+
+    const texto = `Nombre: ${nombre}%0AEmail: ${email}%0AMensaje: ${mensaje}`;
+    window.open(`https://wa.me/${numero}?text=${texto}`, '_blank');
+});
+</script>
+
+ <footer>
+    <div class="redes-sociales">
+        <a href="https://www.facebook.com/ElenasStyles" target="_blank" class="btn-red-social facebook" aria-label="Facebook">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook" width="32" height="32">
+        </a>
+        <a href="https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.instagram.com%2Felenasstyle_%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAYnJpZBEwc2JXTm1uRkNuNWFKazhvcAEeDqU4qpBhLvDuN9yA9t58vXYy8ZtwviBUpVMF-KXkHfROJbtSftDjfKoBmlA_aem_57c7XVbok_eUeEbAP7blvA&h=AT18K1SlAgToo6PSxudooMG9VKBavOEZuzAJXQPu-38NiH55zTI-sOsPUXYH40h7tw1m2obdrwTavC2fZs75ywIWYUWmoFzB3-uqkLpEsWC8UwXArKExicmdPWvxiVRBmiCsbw" target="_blank" class="btn-red-social instagram" aria-label="Instagram">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram" width="32" height="32">
+        </a>
+       <!-- <a href="https://pinterest.com/" target="_blank" class="btn-red-social pinterest" aria-label="Pinterest">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/pinterest.svg" alt="Pinterest" width="32" height="32">
+         </a> -->
+</footer>
+<footer>
+    <p>&copy; 2025 Elena's Style. Todos los derechos reservados. @Emmauel.dg</p>
+</footer>
+</body>
+</html>
